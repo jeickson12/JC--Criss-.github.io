@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JC-@Criss🥵</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #0d0d0d;
+      color: white;
+      padding: 0 15px;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #ff2d55;
+    }
+
+    .profile-img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-top: 10px;
+      border: 3px solid #ff2d55;
+    }
+
+    .gallery {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px 0;
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(255, 45, 85, 0.4);
+      max-width: 400px;
+      width: 100%;
+      transition: transform 0.2s;
+      margin-bottom: 20px;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin: 0 0 10px;
+      font-size: 1.3rem;
+      color: #ff2d55;
+      text-align: center;
+    }
+
+    .card-content a {
+      display: block;
+      color: #1da1f2;
+      text-decoration: none;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .card-content a:hover {
+      text-decoration: underline;
+    }
+
+    /* WhatsApp Popup Styles */
+    .popup-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.5s ease, visibility 0.5s ease;
+    }
+
+    .popup-overlay.show {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .popup-content {
+      background: linear-gradient(135deg, #25D366, #128C7E);
+      border-radius: 15px;
+      padding: 20px;
+      max-width: 90%;
+      width: 400px;
+      text-align: center;
+      position: relative;
+      animation: slideIn 0.5s ease forwards;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+    }
+
+    @keyframes slideIn {
+      from {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    .popup-content img.whatsapp-icon {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 15px;
+    }
+
+    .popup-content h2 {
+      color: white;
+      font-size: 1.5rem;
+      margin: 0 0 10px;
+    }
+
+    .popup-content p {
+      color: white;
+      font-size: 1rem;
+      margin: 0 0 20px;
+    }
+
+    .popup-content .open-btn {
+      background-color: #ffffff;
+      color: #128C7E;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .popup-content .open-btn:hover {
+      background-color: #e0e0e0;
+    }
+
+    .popup-content .close-btn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background: none;
+      border: none;
+      color: white;
+      font-size: 1.5rem;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .popup-content .close-btn:hover {
+      color: #e0e0e0;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.6rem;
+      }
+
+      .card-content h3 {
+        font-size: 1.1rem;
+      }
+
+      .popup-content {
+        width: 90%;
+      }
+
+      .popup-content h2 {
+        font-size: 1.2rem;
+      }
+
+      .popup-content p {
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>@J-C</h1>
+    <img src="perfil.jpg" alt="Foto de perfil" class="profile-img">
+  </header>
+
+  <div class="gallery">
+    <div class="card">
+      <img src="5.jpg" alt="Imagen de Galaxia Sorpresa Personalizada">
+      <div class="card-content">
+        <h3>Galaxia Sorpresa Personalizada</h3>
+        <a href="https://universo-dfd68.web.app/" target="_blank">
+          🔗 Abrir enlace
+        </a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="4.jpg" alt="Imagen de Pistola de Corazones">
+      <div class="card-content">
+        <h3>Pistola de Corazones</h3>
+        <a href="https://compartir-ling.web.app" target="_blank">
+          🔗 Abrir enlace
+        </a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="3.png" alt="Imagen de Con esto dirá que sí">
+      <div class="card-content">
+        <h3>Con esto dirá que sí..!</h3>
+        <a href="https://anthony-cup.github.io/declaracion-bonito-autor-tonyrealjs/" target="_blank">
+          🔗 Abrir enlace
+        </a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="2.jpg" alt="Imagen de Carta sorpresa">
+      <div class="card-content">
+        <h3>Carta sorpresa</h3>
+        <a href="https://anthony-cup.github.io/mi-web-anthony/" target="_blank">
+          🔗 Abrir enlace
+        </a>
+      </div>
+    </div>
+    <div class="card">
+      <img src="1.jpg" alt="Imagen del Proyecto Nanotec">
+      <div class="card-content">
+        <h3>Proyecto: NANOTEC</h3>
+        <a href="https://anthony-cup.github.io/manotext-codgio-realjsweb_/" target="_blank">
+          🔗 Abrir enlace
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Popup -->
+  <div class="popup-overlay" id="whatsapp-popup">
+    <div class="popup-content">
+      <button class="close-btn" onclick="closePopup()">×</button>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Icon" class="whatsapp-icon">
+      <h2>¡Únete a nuestro canal de WhatsApp!</h2>
+      <p> Entra ahora y sé parte de la comunidad! 🔥</p>
+      <button class="open-btn" onclick="window.open('https://whatsapp.com/channel/0029VbBCmBYGZNCvDsnaqi1y', '_blank')">Abrir WhatsApp</button>
+    </div>
+  </div>
+
+  <script>
+    // Show popup on page load
+    window.onload = function() {
+      document.getElementById('whatsapp-popup').classList.add('show');
+    };
+
+    // Close popup function
+    function closePopup() {
+      document.getElementById('whatsapp-popup').classList.remove('show');
+    }
+  </script>
+</body>
+</html>
